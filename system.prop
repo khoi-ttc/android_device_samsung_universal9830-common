@@ -26,12 +26,3 @@ ro.debug_level=0x494d
 
 # Samsung
 ro.product_ship=true
-
-ro.mist.display=1080 x 2400, 120 hz
-ro.mist.battery=4300mah
-ro.mist.soc=Exynos 990
-ro.mist.camera=108MP + 12MP + 12MP
-ro.mist.front=10MP
-ro.mist.platform=Exynos 990
-ro.mist.screen=6.7' Dynamic AMOLED 2X
-ro.mist.device.name=Galaxy Note 20 5G
