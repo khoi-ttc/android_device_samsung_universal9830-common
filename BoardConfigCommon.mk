@@ -146,7 +146,8 @@ VENDOR_SECURITY_PATCH := 2025-07-01
 include device/lineage/sepolicy/exynos/sepolicy.mk
 BOARD_SEPOLICY_TEE_FLAVOR := teegris
 include device/samsung_slsi/sepolicy/sepolicy.mk
-BOARD_VENDOR_SEPOLICY_DIRS += $(COMMON_PATH)/sepolicy/vendor
+BOARD_VENDOR_SEPOLICY_DIRS += $(COMMON_PATH)/sepolicy/vendor \
+    device/lineage/sepolicy/exynos/vendor
 
 # Verified Boot
 BOARD_AVB_ENABLE := true
@@ -162,3 +163,5 @@ include hardware/samsung_slsi-linaro/config/BoardConfig9830.mk
 
 # Call the proprietary setup
 include vendor/samsung/universal9830-common/BoardConfigVendor.mk
+include vendor/halcyon/config/BoardConfigSoong.mk
+
